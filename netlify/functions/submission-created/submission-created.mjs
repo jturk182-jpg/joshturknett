@@ -21,6 +21,8 @@ export const handler = async (event) => {
   if (source === 'jt-speaking' || source === 'jt-contact' || source === 'jt-show-booking') {
     extraTags.length = 0;
     if (source === 'jt-contact' && slug(d.topic)) extraTags.push(`jt-topic-${slug(d.topic)}`);
+    // Speaking leads that arrive through /contact get the same tag as the speaking form, so none is missed (Dec 2026 audit).
+    if (source === 'jt-contact' && slug(d.topic) === 'speaking-or-workshop') extraTags.push('speaking-inquiry');
   }
   if (slug(d['came-from'])) extraTags.push(`jt-from-${slug(d['came-from'])}`);
   const firstName = (d['first-name'] || String(d.name || '').split(' ')[0] || '').trim();

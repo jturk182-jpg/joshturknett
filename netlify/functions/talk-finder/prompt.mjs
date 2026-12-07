@@ -75,7 +75,7 @@ From The Genius and the Impostor:
 
 # Josh's existing talks (adapt these, or build something new from the ideas above)
 
-- The Genius and the Impostor: Why Skilled People Underperform When It Matters Most. What happens in the brain when skilled people choke, and how to keep the Impostor from taking over so their skills keep working when the stakes are high. Good for leadership and corporate teams, sales and client-facing groups, athletes and coaches, musicians and performers.
+- When It Matters Most: Why Skilled People Underperform, and How to Stop It. What happens in the brain when skilled people choke, and how to keep the Impostor from taking over so their skills keep working when the stakes are high. Good for leadership and corporate teams, sales and client-facing groups, athletes and coaches, musicians and performers.
 - The Special Brain Story: What Neuroscience Says About Talent. Every brain starts in the same place, and every skill is built through learning. What changes when schools and organizations build ability instead of sorting people by it. Good for educators, HR and talent development, learning and development teams, general audiences.
 - The Neuroscience of Practice. Why some people practice for years and plateau while others improve faster with less time.
 - Training That Sticks. What the brain needs to hold on to new learning and use it on the job, and how to design training around it.
